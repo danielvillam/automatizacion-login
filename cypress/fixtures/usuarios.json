@@ -1,0 +1,17 @@
+{
+  "entidad": "Test Zone",
+  "usuariosValidos": [
+    {
+      "email": "qa.candidate01@sinergia.com",
+      "password": "Candidato.01"
+    },
+    {
+      "email": "qa.candidate02@sinergia.com",
+      "password": "Candidato.02"
+    }
+  ],
+  "usuarioInvalido": {
+    "email": "usuario_invalido@test.com",
+    "password": "123456"
+  }
+}

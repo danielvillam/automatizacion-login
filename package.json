@@ -1,0 +1,18 @@
+{
+  "name": "automatizacion-login",
+  "version": "1.0.0",
+  "description": "Automatizacion de login con Cypress",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:e2e": "cypress run --spec cypress/e2e/login.cy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
